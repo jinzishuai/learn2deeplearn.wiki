@@ -1,5 +1,7 @@
 # Ref
 
+https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html#using-pip
+
 # Python2 with pip
 
 ```
