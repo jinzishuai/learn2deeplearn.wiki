@@ -10,19 +10,15 @@ export TF_BINARY_URL=https://storage.googleapis.com/tensorflow/linux/cpu/tensorf
 sudo pip install --ignore-installed --upgrade $TF_BINARY_URL
 ```
 
-## Note on numpy
-
-If numpy is not installed or older version (as in Ubuntu-14.04), the pip command will automatically build it from source which might be time consuming.
+Notes:
+* This installation may take some time since it would build dependent packages from source
 ```
 udo pip install --ignore-installed --upgrade $TF_BINARY_URL
 ...
 Successfully installed tensorflow numpy protobuf mock wheel six setuptools funcsigs pbr
 Cleaning up...
-
 ```
-
-### Ubuntu-14.04: two versions
-
+* We might end up with two different version of the same package installed from different sources. For example, numpy on Ubuntu-14.04 has
 ```
 shi@shi-VirtualBox:/usr/local/bin$ pip show numpy
 ---
@@ -39,12 +35,6 @@ Desired=Unknown/Install/Remove/Purge/Hold
 ii  python-numpy               1:1.8.2-0ubuntu0.1 amd64              Numerical Python adds a fast array facility to the Python 
 shi@shi-VirtualBox:/usr/local/bin$ 
 ```
-It seems that the Ubuntu-14.04 version of numpy is too old so that pip will have to install its own version.
-
-### Ubuntu-16.04
-
- 
-
  
 
 # Test of Installation
