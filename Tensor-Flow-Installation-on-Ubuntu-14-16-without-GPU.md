@@ -45,8 +45,7 @@ It seems that the Ubuntu-14.04 version of numpy is too old so that pip will have
 
  
 
-
-```
+ 
 
 # Test of Installation
 
