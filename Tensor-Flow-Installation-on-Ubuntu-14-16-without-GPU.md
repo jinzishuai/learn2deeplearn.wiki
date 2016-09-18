@@ -51,3 +51,11 @@ It seems that the Ubuntu-14.04 version of numpy is too old so that pip will have
 
 https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html#test-the-tensorflow-installation
 
+```
+shi@shi-VirtualBox:~$ python
+Python 2.7.6 (default, Jun 22 2015, 17:58:13) 
+[GCC 4.8.2] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import tensorflow as tf
+>>> 
+```
