@@ -8,3 +8,4 @@ Welcome to the learn2deeplearn wiki!
 
 * [softmax](http://neuralnetworksanddeeplearning.com/chap3.html#softmax)
   * It can be viewed as a "softened" version of the maximum function.
+* [[cross-entropy]]
