@@ -6,6 +6,6 @@ Welcome to the learn2deeplearn wiki!
 
 # Terminologies Explained
 
-* [softmax](http://neuralnetworksanddeeplearning.com/chap3.html#softmax)
+* [softmax](http://neuralnetworksanddeeplearning.com/chap3.html#softmax): exponentiating its inputs and then normalizing them
   * It can be viewed as a "softened" version of the maximum function.
 * [[cross-entropy]]
