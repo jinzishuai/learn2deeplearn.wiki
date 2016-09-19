@@ -3,3 +3,8 @@ Welcome to the learn2deeplearn wiki!
 # Learning of Tensor Flow
 
 * [[Tensor Flow Installation on Ubuntu-14/16 without GPU]]
+
+# Terminologies Explained
+
+* [softmax](http://neuralnetworksanddeeplearning.com/chap3.html#softmax)
+  * It can be viewed as a "softened" version of the maximum function.
