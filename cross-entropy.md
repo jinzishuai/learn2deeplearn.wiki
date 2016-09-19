@@ -1,0 +1,3 @@
+# Refs
+
+* http://colah.github.io/posts/2015-09-Visual-Information/
