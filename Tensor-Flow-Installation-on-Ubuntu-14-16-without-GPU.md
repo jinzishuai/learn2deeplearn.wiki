@@ -37,6 +37,13 @@ shi@shi-VirtualBox:/usr/local/bin$
 ```
  
 
+# Python-3 with pip on Ubuntu-16
+
+```
+apt-get install python3-pip python3-dev
+pip3 install tensorflow
+```
+
 # Test of Installation
 
 https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html#test-the-tensorflow-installation
