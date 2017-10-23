@@ -48,6 +48,7 @@ pip3 install tensorflow
 
 https://www.tensorflow.org/versions/r0.10/get_started/os_setup.html#test-the-tensorflow-installation
 
+## Python-2
 ```
 shi@shi-VirtualBox:~$ python
 Python 2.7.6 (default, Jun 22 2015, 17:58:13) 
@@ -55,4 +56,13 @@ Python 2.7.6 (default, Jun 22 2015, 17:58:13)
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import tensorflow as tf
 >>> 
+```
+## Python-3
+```
+seki@seki-VirtualBox:~/src/learn2deeplearn/deeplearning.ai/C2.ImproveDeepNN/week3/tensorflow_assignment$ python3
+Python 3.5.2 (default, Sep 14 2017, 22:51:06) 
+[GCC 5.4.0 20160609] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import tensorflow as tf
+>>> exit()
 ```
