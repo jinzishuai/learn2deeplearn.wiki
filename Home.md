@@ -3,6 +3,7 @@ Welcome to the learn2deeplearn wiki!
 # Learning of Tensor Flow
 
 * [[Tensor Flow Installation on Ubuntu-14/16 without GPU]]
+* Only the Windows build of tensorflow supports my GPU, so I would always run it on Windows. Ref [#31](https://github.com/jinzishuai/learn2deeplearn/issues/31) and [#42](https://github.com/jinzishuai/learn2deeplearn/issues/42)
 
 # Terminologies Explained
 
