@@ -15,3 +15,7 @@ probabilities on paper. When the values of P(x, y) are written in a grid with
 different values of x in rows and different values of y in columns, it is natural to
 sum across a row of the grid, then write P(x) in the margin of the paper just to
 the right of the row.
+
+# Python
+
+* [[Python Multiplications]]
