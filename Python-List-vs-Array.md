@@ -7,7 +7,7 @@ Example initialization:
 
 List operations: https://docs.python.org/3/tutorial/datastructures.html
 * it is more flexible since it support operations such as `sort()`
-* list can be   **heterogeneous**
+* list can be   **heterogeneous** such as `ls=[1,"2",(3,4)]`
 
 # Array
 
