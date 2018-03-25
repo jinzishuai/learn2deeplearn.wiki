@@ -19,3 +19,4 @@ the right of the row.
 # Python
 
 * [[Python Multiplications]]
+* [[Python List vs Array]]
