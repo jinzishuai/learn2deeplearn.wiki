@@ -10,6 +10,22 @@ List operations: https://docs.python.org/3/tutorial/datastructures.html
 * list can be   **heterogeneous** such as `ls=[1,"2",(3,4)]`
 
 # Array
+## Python Built-in Array = List
+## The Array Class: Not Very Useful
+https://docs.python.org/2/library/array.html
+```python
+import array
+a = array.array('i', [1,2,3]) # i specifics integer array
+```
+It is not possible to have heterogeneous array such as `array.array('i', [1,2,3,"hello"])`.
+
+## Numpy Array
+```python
+import numpy as np
+a=np.array([1,2,3])
+```
+
+It is possible to have heterogenous numpy array like `a=np.array([1,2,3,"hello"])`, even unstructured one like `a=np.array([[1,2,3,"hello"],[11,12,"1:",14]])`.
 
 # Tuple
 Creating a tuple is as simple as putting different comma-separated values. Optionally you can put these comma-separated values between parentheses also.
