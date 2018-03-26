@@ -42,3 +42,15 @@ True
 >>>
 ```
 # Set
+
+A set is an unordered collection with no duplicate elements.
+
+```python
+>>> basket = {'apple', 'orange', 'apple', 'pear', 'orange', 'banana'}
+>>> basket
+{'banana', 'apple', 'pear', 'orange'}
+>>> basket[0]
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: 'set' object does not support indexing
+```
