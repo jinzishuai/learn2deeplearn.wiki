@@ -26,6 +26,9 @@ a=np.array([1,2,3])
 ```
 
 It is possible to have heterogenous numpy array like `a=np.array([1,2,3,"hello"])`, even unstructured one like `a=np.array([[1,2,3,"hello"],[11,12,"1:",14]])`.
+### numpy.ndarray vs numpy.matrix
+
+A matrix is a specialized 2-D array that retains its 2-D nature through operations. It has certain special operators, such as * (matrix multiplication) and ** (matrix power).
 
 # Tuple
 Creating a tuple is as simple as putting different comma-separated values. Optionally you can put these comma-separated values between parentheses also.
